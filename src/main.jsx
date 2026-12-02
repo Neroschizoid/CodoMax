@@ -105,10 +105,7 @@ function App() {
           </section>
         )}
 
-        <div className="demo-note">
-          <strong>DEMO ONLY</strong>
-          <span>Frontend-only sample. This is not an official certificate verification service.</span>
-        </div>
+       
       </section>
 
       <section className="qr-section">
