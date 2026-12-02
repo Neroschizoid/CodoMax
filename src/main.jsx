@@ -13,11 +13,11 @@ const CERTIFICATE_DIRECTORY = [
     organization: "Codomax Digital Solutions"
   },
   {
-    id: "DEMO/CERT/100001",
-    internName: "Aarav Sharma",
-    track: "Web Development",
-    college: "Demo Institute of Technology",
-    organization: "Example Learning Studio"
+    id: "CDM/CERT/712606",
+    internName: "Paras Madan",
+    track: "AI & ML",
+    college: "G.L. Bajaj Institute of Technology and Management",
+    organization: "Codomax Digital Solutions"
   }
 ];
 
